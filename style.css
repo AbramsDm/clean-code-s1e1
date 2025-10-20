@@ -29,7 +29,7 @@ body {
 .menu-text {
     width: 56%;
     display: inline-block;
-    flex-grow: 1
+    flex-grow: 1;
 }
 .create-item {
     display: flex;
@@ -116,7 +116,7 @@ body {
     width: 226px;
 }
 .task-menu-item > .input-text {
-    width: 226px
+    width: 226px;
 }
 .button-delete .img {
     height: 2em;
@@ -129,13 +129,13 @@ body {
 
 /* Completed */
 #completed-menu .label {
-    text-decoration: line-through
+    text-decoration: line-through;
     color: #888;
 }
 
 /* Edit Task */
 .task-menu .task-menu-item .input-text {
-    display: none
+    display: none;
 }
 
 .task-menu .task-menu-item.menu-item-edit .input-text {
