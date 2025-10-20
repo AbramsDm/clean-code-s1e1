@@ -18,8 +18,8 @@ body {
 }
 
 @media (max-width:768px) {
-.main { text-align: center;
-}
+  .main { text-align: center;
+  }
 }
 .scheduler-task {
     display: block;
