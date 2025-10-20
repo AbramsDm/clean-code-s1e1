@@ -38,10 +38,12 @@ body {
     margin: 0;
     padding: 0px;
 }
-.task-menu-item, .stage-title {
+.task-menu-item,
+.stage-title {
     list-style: none;
 }
-.menu-input,.button{
+.menu-input,
+.button{
     outline: none;
 }
 .button {
